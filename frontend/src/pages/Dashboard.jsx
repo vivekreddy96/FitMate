@@ -1,6 +1,6 @@
 import React, { useContext, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { AuthContext, API_URL } from '../context/AuthContext';
+import { AuthContext, API_URL, API_BASE_URL } from '../context/AuthContext';
 import { ResponsiveContainer, LineChart, Line, XAxis, YAxis, Tooltip, CartesianGrid } from 'recharts';
 import { Flame, Trophy, CheckCircle, Scale, Award, Droplet, Footprints, Settings, Sparkles, Plus, RefreshCw, Camera, ChevronRight } from 'lucide-react';
 
@@ -647,7 +647,7 @@ export default function Dashboard() {
                     <div className="aspect-[3/4] bg-gray-200 dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-300 dark:border-gray-800 flex items-center justify-center">
                       {progressHistory[progressHistory.length - 1]?.front ? (
                         <img
-                          src={`http://localhost:5005${progressHistory[progressHistory.length - 1].front}`}
+                          src={`${API_BASE_URL}${progressHistory[progressHistory.length - 1].front}`}
                           alt="Before front"
                           className="w-full h-full object-cover"
                         />
@@ -663,7 +663,7 @@ export default function Dashboard() {
                     <div className="aspect-[3/4] bg-gray-200 dark:bg-gray-900 rounded-xl overflow-hidden border border-cyan-500/20 flex items-center justify-center">
                       {progressHistory[0]?.front ? (
                         <img
-                          src={`http://localhost:5005${progressHistory[0].front}`}
+                          src={`${API_BASE_URL}${progressHistory[0].front}`}
                           alt="Current front"
                           className="w-full h-full object-cover"
                         />

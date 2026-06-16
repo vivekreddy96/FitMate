@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useContext } from 'react';
-import { AuthContext, API_URL } from '../context/AuthContext';
+import { AuthContext, API_URL, API_BASE_URL } from '../context/AuthContext';
 import { Camera, Image as ImageIcon, Eye, EyeOff, ShieldCheck, Scale, Award, Sparkles, RefreshCw, ChevronRight, FileText } from 'lucide-react';
 
 export default function ProgressTracker() {
@@ -325,7 +325,7 @@ export default function ProgressTracker() {
                           <div key={angle} className="relative aspect-square rounded-xl bg-gray-200 dark:bg-gray-900 border border-gray-300/50 dark:border-gray-800/50 overflow-hidden group flex items-center justify-center">
                             {entry[angle] ? (
                               <img
-                                src={`http://localhost:5005${entry[angle]}`}
+                                src={`${API_BASE_URL}${entry[angle]}`}
                                 alt={`${angle} view`}
                                 className="w-full h-full object-cover transition-transform group-hover:scale-110"
                               />
@@ -398,7 +398,7 @@ export default function ProgressTracker() {
                     <div className="aspect-[3/4] bg-gray-200 dark:bg-gray-900 rounded-2xl border border-gray-300/50 dark:border-gray-800/50 overflow-hidden flex items-center justify-center shadow-md">
                       {beforeEntry?.[compareAngle] ? (
                         <img
-                          src={`http://localhost:5005${beforeEntry[compareAngle]}`}
+                          src={`${API_BASE_URL}${beforeEntry[compareAngle]}`}
                           alt="Before photo"
                           className="w-full h-full object-cover"
                         />
@@ -414,7 +414,7 @@ export default function ProgressTracker() {
                     <div className="aspect-[3/4] bg-gray-200 dark:bg-gray-900 rounded-2xl border border-cyan-500/20 dark:border-cyan-500/10 overflow-hidden flex items-center justify-center shadow-md">
                       {currentEntry?.[compareAngle] ? (
                         <img
-                          src={`http://localhost:5005${currentEntry[compareAngle]}`}
+                          src={`${API_BASE_URL}${currentEntry[compareAngle]}`}
                           alt="Current photo"
                           className="w-full h-full object-cover"
                         />

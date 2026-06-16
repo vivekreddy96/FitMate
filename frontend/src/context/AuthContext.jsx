@@ -2,7 +2,14 @@ import React, { createContext, useState, useEffect } from 'react';
 
 export const AuthContext = createContext();
 
-export const API_URL = 'http://localhost:5005/api';
+export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || (
+  window.location.port === '5173' || window.location.port === '3000'
+    ? 'http://localhost:5005'
+    : ''
+);
+
+export const API_URL = `${API_BASE_URL}/api`;
+
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);

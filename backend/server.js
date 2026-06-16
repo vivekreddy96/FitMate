@@ -64,6 +64,24 @@ app.get('/api/health', (req, res) => {
   });
 });
 
+// Serve static files from the React frontend app in production
+const frontendDistPath = path.join(__dirname, '..', 'frontend', 'dist');
+if (fs.existsSync(frontendDistPath)) {
+  app.use(express.static(frontendDistPath));
+  
+  // Anything that doesn't match an API route or uploads folder, serve index.html
+  app.get('*', (req, res) => {
+    if (!req.path.startsWith('/api') && !req.path.startsWith('/uploads')) {
+      res.sendFile(path.join(frontendDistPath, 'index.html'));
+    } else {
+      res.status(404).json({ error: 'Endpoint not found' });
+    }
+  });
+} else {
+  console.log('Frontend build not found at:', frontendDistPath);
+  console.log('Server running in API-only mode.');
+}
+
 // Start Server
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
