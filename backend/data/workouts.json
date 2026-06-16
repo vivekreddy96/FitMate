@@ -1,0 +1,86 @@
+{
+  "Fat Loss": {
+    "Home": {
+      "title": "Bodyweight HIIT Shred",
+      "duration": "25 mins",
+      "calories": "250 kcal",
+      "difficulty": "Medium",
+      "exercises": [
+        { "name": "Jumping Jacks", "sets": "4", "reps": "45 secs", "instruction": "Cardio warm-up, keep core tight." },
+        { "name": "Bodyweight Squats", "sets": "4", "reps": "15 reps", "instruction": "Drop hips back, knees behind toes." },
+        { "name": "Push-Ups (or Knee Push-Ups)", "sets": "3", "reps": "12 reps", "instruction": "Focus on slow eccentric down." },
+        { "name": "Mountain Climbers", "sets": "4", "reps": "40 secs", "instruction": "Keep back flat, drive knees to chest." },
+        { "name": "Plank Hold", "sets": "3", "reps": "60 secs", "instruction": "Squeeze glutes, push floor away." }
+      ]
+    },
+    "Gym": {
+      "title": "Gym Cardio & Circuit Shred",
+      "duration": "45 mins",
+      "calories": "450 kcal",
+      "difficulty": "Hard",
+      "exercises": [
+        { "name": "Treadmill Incline Walk/Run", "sets": "1", "reps": "15 mins", "instruction": "Incline 8.0, Speed 5-7 km/h." },
+        { "name": "Goblet Squats", "sets": "4", "reps": "12 reps", "instruction": "Use heavy dumbbell, keep spine erect." },
+        { "name": "Lat Pulldowns", "sets": "4", "reps": "15 reps", "instruction": "Pull to upper chest, squeeze scapula." },
+        { "name": "Dumbbell Thrusters", "sets": "3", "reps": "10 reps", "instruction": "Squat to overhead press fluidly." },
+        { "name": "Elliptical Sprint intervals", "sets": "1", "reps": "10 mins", "instruction": "30s high intensity, 30s recover." }
+      ]
+    }
+  },
+  "Muscle Gain": {
+    "Home": {
+      "title": "Calisthenics Hypertrophy",
+      "duration": "35 mins",
+      "calories": "200 kcal",
+      "difficulty": "Medium",
+      "exercises": [
+        { "name": "Decline Push-Ups", "sets": "4", "reps": "12 reps", "instruction": "Elevate feet on chair/couch to target upper chest." },
+        { "name": "Bulgarian Split Squats", "sets": "4", "reps": "12 reps/leg", "instruction": "One foot back on chair. Focus on quad stretch." },
+        { "name": "Doorway/Towel Rows", "sets": "4", "reps": "15 reps", "instruction": "Pull chest towards frame, squeeze upper back." },
+        { "name": "Pike Push-Ups", "sets": "3", "reps": "8 reps", "instruction": "Elevate hips high, push head down and forward." },
+        { "name": "Single Leg Calf Raises", "sets": "3", "reps": "20 reps/leg", "instruction": "Use step ledge, full range of motion." }
+      ]
+    },
+    "Gym": {
+      "title": "Push-Pull-Legs Hypertrophy",
+      "duration": "55 mins",
+      "calories": "350 kcal",
+      "difficulty": "Hard",
+      "exercises": [
+        { "name": "Barbell Squats", "sets": "4", "reps": "8 reps", "instruction": "Warm up well. Focus on depth and control." },
+        { "name": "Flat Bench Press", "sets": "4", "reps": "8 reps", "instruction": "Retract shoulder blades. Do not bounce off chest." },
+        { "name": "Barbell Rows", "sets": "4", "reps": "10 reps", "instruction": "Pull bar to lower chest, pull with elbows." },
+        { "name": "Dumbbell Shoulder Press", "sets": "3", "reps": "10 reps", "instruction": "Keep elbows slightly tucked forward." },
+        { "name": "Incline DB Bicep Curls", "sets": "3", "reps": "12 reps", "instruction": "Keep elbows behind body, full stretch." }
+      ]
+    }
+  },
+  "Stay Fit": {
+    "Home": {
+      "title": "Full-Body Mobility & Tone",
+      "duration": "20 mins",
+      "calories": "150 kcal",
+      "difficulty": "Easy",
+      "exercises": [
+        { "name": "Glute Bridges", "sets": "3", "reps": "15 reps", "instruction": "Squeeze glutes at top, hold for 2s." },
+        { "name": "Reverse Lunges", "sets": "3", "reps": "12 reps/leg", "instruction": "Step back, drop knee to 90 degrees." },
+        { "name": "Bird-Dog", "sets": "3", "reps": "10 reps/side", "instruction": "Extend opposite arm & leg, keep core stable." },
+        { "name": "Cobra Stretch to Child's Pose", "sets": "3", "reps": "5 rounds", "instruction": "Hold each position for 5s. Focus on breathing." },
+        { "name": "Plank-to-Down-Dog", "sets": "3", "reps": "10 reps", "instruction": "Transition slowly, stretch hamstrings & calves." }
+      ]
+    },
+    "Gym": {
+      "title": "Functional Fitness & Conditioning",
+      "duration": "40 mins",
+      "calories": "300 kcal",
+      "difficulty": "Medium",
+      "exercises": [
+        { "name": "Kettlebell Swings", "sets": "4", "reps": "20 reps", "instruction": "Hinge from hips, snap hips forward." },
+        { "name": "Cable Woodchoppers", "sets": "3", "reps": "12 reps/side", "instruction": "Rotate from core, stable feet." },
+        { "name": "Lat Pulldowns", "sets": "3", "reps": "12 reps", "instruction": "Focus on muscle mind connection." },
+        { "name": "Leg Press", "sets": "3", "reps": "15 reps", "instruction": "Keep heels flat on platform." },
+        { "name": "Rowing Machine", "sets": "1", "reps": "10 mins", "instruction": "Steady state pace. Keep chest tall." }
+      ]
+    }
+  }
+}

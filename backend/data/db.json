@@ -1,0 +1,135 @@
+{
+  "users": [
+    {
+      "_id": "0zbsc3rmqg273op",
+      "streakCount": 0,
+      "lastActiveDate": "",
+      "badges": [],
+      "age": 30,
+      "height": 180,
+      "weight": 80,
+      "goalWeight": 75,
+      "gender": "Male",
+      "activityLevel": "Moderately Active",
+      "targetCalories": 2000,
+      "targetWater": 3000,
+      "targetSteps": 10000,
+      "createdAt": "2026-06-16T03:05:00.265Z",
+      "name": "Test Runner",
+      "email": "test@fitmate.com",
+      "password": "hashedpassword123"
+    },
+    {
+      "_id": "g876c8bmqg2dbxd",
+      "streakCount": 0,
+      "lastActiveDate": "",
+      "badges": [],
+      "age": 30,
+      "height": 180,
+      "weight": 80,
+      "goalWeight": 75,
+      "gender": "Male",
+      "activityLevel": "Moderately Active",
+      "targetCalories": 2000,
+      "targetWater": 3000,
+      "targetSteps": 10000,
+      "createdAt": "2026-06-16T03:09:50.881Z",
+      "name": "Test Runner",
+      "email": "test@fitmate.com",
+      "password": "hashedpassword123"
+    },
+    {
+      "_id": "5vhhl03mqg32oqo",
+      "streakCount": 1,
+      "lastActiveDate": "2026-06-16",
+      "badges": [
+        "First Step"
+      ],
+      "age": 20,
+      "height": 176,
+      "weight": 100,
+      "goalWeight": 85,
+      "gender": "Male",
+      "activityLevel": "Moderately Active",
+      "targetCalories": 2847,
+      "targetWater": 4000,
+      "targetSteps": 10000,
+      "createdAt": "2026-06-16T03:29:33.888Z",
+      "name": "O VIVEKREDDY",
+      "email": "admin@example.com",
+      "password": "$2a$10$VsBDeziZxhNwUJuzFTvH7Oc3QmKRvqIiHLw6tGbPb0wa9j0h/d2VC"
+    }
+  ],
+  "weightLogs": [
+    {
+      "_id": "qsxcyqdmqg273or",
+      "createdAt": "2026-06-16T03:05:00.267Z",
+      "userId": "0zbsc3rmqg273op",
+      "weight": 80,
+      "date": "2026-06-16"
+    },
+    {
+      "_id": "27pmstcmqg2dbxh",
+      "createdAt": "2026-06-16T03:09:50.885Z",
+      "userId": "g876c8bmqg2dbxd",
+      "weight": 80,
+      "date": "2026-06-16"
+    },
+    {
+      "_id": "7px4twsmqg33hcb",
+      "createdAt": "2026-06-16T03:30:10.955Z",
+      "userId": "5vhhl03mqg32oqo",
+      "weight": 100,
+      "date": "2026-06-16"
+    }
+  ],
+  "activityLogs": [
+    {
+      "_id": "by4rbkdmqg273os",
+      "waterIntake": 500,
+      "steps": 8000,
+      "caloriesConsumed": 0,
+      "caloriesBurned": 0,
+      "createdAt": "2026-06-16T03:05:00.268Z",
+      "userId": "0zbsc3rmqg273op",
+      "date": "2026-06-16"
+    },
+    {
+      "_id": "9tmlyapmqg2dbxj",
+      "waterIntake": 500,
+      "steps": 8000,
+      "caloriesConsumed": 0,
+      "caloriesBurned": 0,
+      "createdAt": "2026-06-16T03:09:50.887Z",
+      "userId": "g876c8bmqg2dbxd",
+      "date": "2026-06-16"
+    },
+    {
+      "_id": "xrpdm6dmqg32oux",
+      "waterIntake": 0,
+      "steps": 0,
+      "caloriesConsumed": 0,
+      "caloriesBurned": 0,
+      "createdAt": "2026-06-16T03:29:34.041Z",
+      "userId": "5vhhl03mqg32oqo",
+      "date": "2026-06-16"
+    }
+  ],
+  "chatMessages": [],
+  "progressPhotos": [
+    {
+      "_id": "7sdnc36mqg2dbxl",
+      "isPrivate": true,
+      "aiAnalysis": {
+        "progressScore": 65,
+        "percentageImprovement": 10,
+        "recommendations": "Continue current routine"
+      },
+      "createdAt": "2026-06-16T03:09:50.889Z",
+      "userId": "g876c8bmqg2dbxd",
+      "date": "2026-06-16",
+      "photoType": "front",
+      "photoUrl": "/uploads/test_front.png"
+    }
+  ]
+}
